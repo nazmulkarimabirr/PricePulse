@@ -1,0 +1,94 @@
+/* Global */
+.root {
+    -fx-font-family: "Segoe UI", sans-serif;
+    -fx-background-color: #f3e8ff;
+}
+
+/* Buttons */
+.button {
+    -fx-background-color: #7c3aed;
+    -fx-text-fill: white;
+    -fx-font-size: 13px;
+    -fx-background-radius: 6;
+    -fx-padding: 8 16;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: #6d28d9;
+}
+.button:pressed {
+    -fx-background-color: #5b21b6;
+}
+
+/* Text fields */
+.text-field, .password-field {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: #a78bfa;
+    -fx-border-radius: 6;
+    -fx-padding: 8;
+}
+
+/* ComboBox */
+.combo-box {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: #a78bfa;
+}
+.combo-box .arrow-button {
+    -fx-background-color: #c4b5fd;
+}
+
+/* TableView */
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #8b5cf6;
+    -fx-border-radius: 4;
+}
+.table-view .column-header {
+    -fx-background-color: #c4b5fd;
+}
+.table-view .column-header .label {
+    -fx-text-fill: #4c1d95;
+}
+.table-row-cell:selected {
+    -fx-background-color: #a78bfa;
+}
+.table-row-cell:hover {
+    -fx-background-color: #ddd6fe;
+}
+
+/* ListView */
+.list-view {
+    -fx-background-color: white;
+    -fx-border-color: #8b5cf6;
+}
+
+/* BarChart */
+.chart-bar {
+    -fx-bar-fill: #7c3aed;
+}
+.chart-legend {
+    -fx-background-color: transparent;
+}
+
+/* Dashboard-scoped control fixes */
+.dashboard-combo {
+    -fx-background-color: white;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 1;
+    -fx-background-radius: 6;
+    -fx-border-radius: 6;
+}
+.dashboard-combo .arrow-button {
+    -fx-background-color: #f8fafc;
+    -fx-border-color: #e2e8f0;
+    -fx-border-width: 0 0 0 1;
+}
+.dashboard-combo .arrow {
+    -fx-background-color: #334155;
+}
+.dashboard-combo .list-cell {
+    -fx-text-fill: #0f172a;
+    -fx-font-size: 14px;
+}

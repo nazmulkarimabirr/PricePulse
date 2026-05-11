@@ -1,0 +1,50 @@
+[
+  {
+    "query": "iphone",
+    "timestamp": "2026-05-11 06:53",
+    "resultCount": 10,
+    "platforms": "Amazon, Daraz, Alibaba, Flipkart",
+    "username": "abir",
+    "cacheFile": ""
+  },
+  {
+    "query": "Laptop",
+    "timestamp": "May 11, 03:51",
+    "resultCount": 24,
+    "platforms": "Amazon, Daraz, Alibaba, Flipkart",
+    "username": "abir",
+    "cacheFile": ""
+  },
+  {
+    "query": "Phone",
+    "timestamp": "May 11, 03:47",
+    "resultCount": 24,
+    "platforms": "Amazon, Daraz, Alibaba, Flipkart",
+    "username": "abir",
+    "cacheFile": ""
+  },
+  {
+    "query": "Apple",
+    "timestamp": "May 09, 21:11",
+    "resultCount": 9,
+    "platforms": "Amazon, Daraz, Alibaba, Flipkart",
+    "username": "abir",
+    "cacheFile": ""
+  },
+  {
+    "query": "MacBook Air M2",
+    "timestamp": "2026-05-09T15:16:56.996198",
+    "resultCount": 9,
+    "platforms": "",
+    "username": "",
+    "cacheFile": ""
+  },
+  {
+    "query": "Hp",
+    "timestamp": "2026-05-09T16:12:47.473892",
+    "resultCount": 9,
+    "platforms": "",
+    "username": "",
+    "cacheFile": ""
+  }
+]
